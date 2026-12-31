@@ -1,0 +1,9 @@
+# Source
+
+- Repo: https://github.com/coreyhaines31/marketingskills
+- Commit: 47035bbd89c1b472dc54c011189d234d68e9c234
+- Fetched: 2026-12-31
+- License: MIT. Copy kept in this folder; redistribution allowed with the notice kept.
+- Skills copied: copywriting, copy-editing, cold-email, prospecting, launch, ai-seo, seo-audit, schema, programmatic-seo, site-architecture, social, video, aso, product-marketing, offers, pricing, onboarding, cro, lead-magnets, directory-submissions, image, marketing-psychology, customer-research, free-tools, referrals, ad-creative, content-strategy, emails
+- Text files only: images, fonts and other binaries left out.
+- Changes made here: a "SKIII notes" section added at the end of some SKILL.md files; example e-mail addresses, long digit strings and key-like strings replaced with [email] / [number] / [key] placeholders in: copywriting/references/copy-frameworks.md, copy-editing/SKILL.md, prospecting/SKILL.md, prospecting/references/list-sizing-and-refill.md, launch/SKILL.md, ai-seo/SKILL.md, ai-seo/references/agent-defaults.md, ai-seo/references/fact-consistency.md, ai-seo/references/youtube-ai-citations.md, seo-audit/SKILL.md, schema/SKILL.md, programmatic-seo/SKILL.md, site-architecture/SKILL.md, social/SKILL.md, video/SKILL.md, aso/SKILL.md, offers/evals/evals.json, offers/references/guarantee-design.md, offers/references/saas-offers.md, pricing/SKILL.md, onboarding/SKILL.md, cro/SKILL.md, cro/references/form.md, lead-magnets/SKILL.md, directory-submissions/SKILL.md, image/SKILL.md, marketing-psychology/SKILL.md, free-tools/SKILL.md, referrals/SKILL.md, referrals/references/affiliate-programs.md, ad-creative/evals/evals.json, ad-creative/references/imessage-video-ads.md, ad-creative/references/static-ad-templates.md, content-strategy/SKILL.md, emails/SKILL.md.
